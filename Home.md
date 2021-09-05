@@ -54,11 +54,11 @@ The accuracy is 0.53, and confusion matrix is below:
 * First, need to config the path in yolo/python/darknet.py `lib = CDLL("yolo/libdarknet.so", RTLD_GLOBAL)`. 
 * Then run yolo/python/detector.py to get the confusion matrix, need to config `dataset = 'AWA2'`. For different model, config `model_type = 'tiny'` or `model_type = 'small'`.
 ### a) Results for tiny model (Yolov3)
-The accuracy is 0.72, and confusion matrix is below:
+The accuracy is 0.72, and confusion matrix is below:  
 ![](https://github.com/Lydia-yang/yolo/blob/master/results/awa2_tiny_cm.PNG)
 ![](https://github.com/Lydia-yang/yolo/blob/master/results/AWA2_tiny.png)
 ### b) Results for samll model (Yolov2)
-The accuracy is 0.91, and confusion matrix is below:
+The accuracy is 0.91, and confusion matrix is below:  
 ![](https://github.com/Lydia-yang/yolo/blob/master/results/AWA2-yolov2-cm.PNG)
 ![](https://github.com/Lydia-yang/yolo/blob/master/results/AWA2_yolov2.png)
 # 5. Analysis 
